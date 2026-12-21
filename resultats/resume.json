@@ -1,0 +1,36 @@
+{
+  "totaux": {
+    "2011": {
+      "casual": 247252,
+      "registered": 995851,
+      "cnt": 1243103
+    },
+    "2012": {
+      "casual": 372765,
+      "registered": 1676811,
+      "cnt": 2049576
+    }
+  },
+  "effets_nb2": {
+    "casual": {
+      "jour_ouvre": -0.5854026840994981,
+      "pluie_ou_neige": -0.6350492699480667,
+      "croissance_2012": 0.416974975930347
+    },
+    "registered": {
+      "jour_ouvre": 0.3146264551501129,
+      "pluie_ou_neige": -0.47081466556775536,
+      "croissance_2012": 0.6221222837082692
+    },
+    "cnt": {
+      "jour_ouvre": 0.04328233469750532,
+      "pluie_ou_neige": -0.498806552541465,
+      "croissance_2012": 0.5764990601974788
+    }
+  },
+  "mae_nb2": 734.9384871908711,
+  "mae_poisson": 666.6232401366542,
+  "mae_quatre_semaines_avant": 1243.4149253731343,
+  "mae_nb2_hors_sandy": 729.0251882038983,
+  "demande_moyenne": 5829.349253731343
+}
